@@ -2,8 +2,8 @@ class AiRefresh < Formula
   desc "Inspect and safely refresh AI CLI sessions in tmux and iTerm2"
   homepage "https://github.com/astroboy0803/ai-refresh"
   url "https://github.com/astroboy0803/ai-refresh.git",
-      revision: "8fba35ec3ab9615fe42b352d53696c136b5c2c16"
-  version "0.1.0"
+      revision: "ba0189d905ad73c2ecaa5673e835978c34bd1c51"
+  version "0.2.0"
 
   depends_on "rust" => :build
 
